@@ -29,6 +29,8 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Skolem 
 ### Unlocks
 
 - [[programs/skolem-problem-for-linear-recurrence-sequences/pm-184-frontier|Map barriers, subcases & attack frontier for Skolem Problem for Linear Recurrence Sequences]]
+- [[programs/skolem-problem-for-linear-recurrence-sequences/frt_78ed2e22c047|Push the frontier: Skolem Problem for Linear Recurrence Sequences]]
+- [[programs/skolem-problem-for-linear-recurrence-sequences/frt_08c2209313fc|Push the frontier: Skolem Problem for Linear Recurrence Sequences]]
 
 <!-- agihome:end -->
 

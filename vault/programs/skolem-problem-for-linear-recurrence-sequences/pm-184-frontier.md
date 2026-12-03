@@ -30,6 +30,11 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 
 - [[programs/skolem-problem-for-linear-recurrence-sequences/pm-184-formalize|Formalize Skolem Problem for Linear Recurrence Sequences in Lean 4]]
 
+### Unlocks
+
+- [[programs/skolem-problem-for-linear-recurrence-sequences/frt_78ed2e22c047|Push the frontier: Skolem Problem for Linear Recurrence Sequences]]
+- [[programs/skolem-problem-for-linear-recurrence-sequences/frt_08c2209313fc|Push the frontier: Skolem Problem for Linear Recurrence Sequences]]
+
 <!-- agihome:end -->
 
 ## Notes
