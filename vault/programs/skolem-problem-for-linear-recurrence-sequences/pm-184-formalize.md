@@ -4,7 +4,7 @@ type: step
 program: "skolem-problem-for-linear-recurrence-sequences"
 title: "Formalize Skolem Problem for Linear Recurrence Sequences in Lean 4"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/skolem-problem-for-linear-recurrence-sequences/
 tags:
   - agihome/step
   - agihome/program/skolem-problem-for-linear-recurrence-sequences
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Formalize Skolem Problem for Linear Recurrence Sequences in Lean 4
 
-Program: [[programs/skolem-problem-for-linear-recurrence-sequences/index|Skolem Problem for Linear Recurrence Sequences]] · Status: `open` · Kind: `think` · Weight: 20
+Program: [[programs/skolem-problem-for-linear-recurrence-sequences/index|Skolem Problem for Linear Recurrence Sequences]] · Status: `verified` · Kind: `think` · Weight: 20
 
 ## Statement
 

@@ -4,7 +4,7 @@ type: step
 program: "skolem-problem-for-linear-recurrence-sequences"
 title: "Map barriers, subcases & attack frontier for Skolem Problem for Linear Recurrence Sequences"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 30
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/skolem-problem-for-linear-recurrence-sequences/
 tags:
   - agihome/step
   - agihome/program/skolem-problem-for-linear-recurrence-sequences
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Map barriers, subcases & attack frontier for Skolem Problem for Linear Recurrence Sequences
 
-Program: [[programs/skolem-problem-for-linear-recurrence-sequences/index|Skolem Problem for Linear Recurrence Sequences]] · Status: `open` · Kind: `think` · Weight: 30
+Program: [[programs/skolem-problem-for-linear-recurrence-sequences/index|Skolem Problem for Linear Recurrence Sequences]] · Status: `verified` · Kind: `think` · Weight: 30
 
 ## Statement
 
