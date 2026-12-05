@@ -6,7 +6,7 @@ title: "Formalize Skolem Problem for Linear Recurrence Sequences in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/skolem-problem-for-linear-recurrence-sequences/#step-pm-184-formalize"

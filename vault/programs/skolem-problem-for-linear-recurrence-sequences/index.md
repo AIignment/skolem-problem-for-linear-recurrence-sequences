@@ -26,9 +26,9 @@ Decide algorithmically, given an integer (or algebraic) linear recurrence sequen
 ## Steps
 
 - [[programs/skolem-problem-for-linear-recurrence-sequences/pm-184-formalize|Formalize Skolem Problem for Linear Recurrence Sequences in Lean 4]] `verified` · w20
+- [[programs/skolem-problem-for-linear-recurrence-sequences/pm-184-frontier|Map barriers, subcases & attack frontier for Skolem Problem for Linear Recurrence Sequences]] `verified` · w30
 - [[programs/skolem-problem-for-linear-recurrence-sequences/frt_78ed2e22c047|Push the frontier: Skolem Problem for Linear Recurrence Sequences]] `verified` · w60
 - [[programs/skolem-problem-for-linear-recurrence-sequences/frt_08c2209313fc|Push the frontier: Skolem Problem for Linear Recurrence Sequences]] `verified` · w60
-- [[programs/skolem-problem-for-linear-recurrence-sequences/pm-184-frontier|Map barriers, subcases & attack frontier for Skolem Problem for Linear Recurrence Sequences]] `verified` · w30
 
 <!-- agihome:end -->
 

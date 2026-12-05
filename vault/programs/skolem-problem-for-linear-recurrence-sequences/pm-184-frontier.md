@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Skolem Problem for Linear R
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/skolem-problem-for-linear-recurrence-sequences/#step-pm-184-frontier"
